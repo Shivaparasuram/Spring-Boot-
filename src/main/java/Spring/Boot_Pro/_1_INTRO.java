@@ -28,10 +28,13 @@ Spring boot -- extension of Spring --(kind assistant ready-made codes) -- Tomcat
 
 
 DI(dependency injection) --
+A design pattern where an object’s dependencies
+(the other objects it needs to work)
+are provided to it rather than the object creating them itself.
 
 pom.xml --  where we can add DI(features ,RAM)
 
-MAVEN -- Project tools
+MAVEN -- Project tools --where we can choose the dependency and add it
 
 Artifact ID -- Project name
 
@@ -68,6 +71,10 @@ Primary Key -- @Id
 @PostMapping -- write data
 @PutMapping -- update
 @Delete -- delete
+
+- Hibernate is an ORM (Object-Relational Mapping) tool that maps Java objects to database tables.
+- It automatically handles CRUD operations (Create, Read, Update, Delete).
+
 
 JpaRepository -- accept table and ID
 
