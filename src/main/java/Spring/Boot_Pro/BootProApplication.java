@@ -14,7 +14,8 @@ public class BootProApplication {
 
     // TO INSERT THE VALUES FROM HERE
 
- /*   @Bean
+ /*
+  @Bean
    public CommandLineRunner demo(Student_Repository student_repository) {
 
        return args -> {
